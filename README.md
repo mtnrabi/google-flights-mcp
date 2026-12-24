@@ -1,5 +1,7 @@
 # Google Flights MCP: real-time fares your agent can search across a whole date range
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mtnrabi-google-flights-mcp-91299e2c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mtnrabi-google-flights-mcp-91299e2c)
+
 An MCP server for live flight prices and hotel rates: Claude, Claude Code, Cursor, Cline and any other MCP client get
 real-time Google Flights fares and Booking.com room rates as tools. One call searches a date range and a list of destination
 airports, every fare carries Google's own low / typical / high verdict and price range, and a round trip is priced as one
